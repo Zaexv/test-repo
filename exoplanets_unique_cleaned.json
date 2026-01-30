@@ -1,0 +1,92 @@
+[
+  {
+    "pl_name": "Proxima Centauri b",
+    "ra": 217.4289,
+    "dec": -62.6795,
+    "sy_dist": 1.3,
+    "physical_properties": {
+      "inferred_composition": "Rocky"
+    }
+  },
+  {
+    "pl_name": "TRAPPIST-1 e",
+    "ra": 346.6,
+    "dec": -5.04,
+    "sy_dist": 12.1,
+    "physical_properties": {
+      "inferred_composition": "Rocky"
+    }
+  },
+  {
+    "pl_name": "Kepler-186 f",
+    "ra": 298.65,
+    "dec": 43.95,
+    "sy_dist": 178.5,
+    "physical_properties": {
+      "inferred_composition": "Rocky"
+    }
+  },
+  {
+    "pl_name": "Wasp-121 b",
+    "ra": 107.13,
+    "dec": -39.09,
+    "sy_dist": 270.0,
+    "physical_properties": {
+      "inferred_composition": "Gas Giant"
+    }
+  },
+  {
+    "pl_name": "GJ 1214 b",
+    "ra": 257.6,
+    "dec": 4.9,
+    "sy_dist": 14.6,
+    "physical_properties": {
+      "inferred_composition": "Gas/Liquid Rich"
+    }
+  },
+  {
+    "pl_name": "Kepler-22 b",
+    "ra": 289.2,
+    "dec": 47.9,
+    "sy_dist": 190.0,
+    "physical_properties": {
+      "inferred_composition": "Gas/Liquid Rich"
+    }
+  },
+  {
+    "pl_name": "OGLE-2005-BLG-390L b",
+    "ra": 269.6,
+    "dec": -30.6,
+    "sy_dist": 6500.0,
+    "physical_properties": {
+      "inferred_composition": "Unknown"
+    }
+  },
+  {
+    "pl_name": "Kepler-452 b",
+    "ra": 296.0,
+    "dec": 44.5,
+    "sy_dist": 430.0,
+    "physical_properties": {
+      "inferred_composition": "Rocky"
+    }
+  },
+  {
+    "pl_name": "55 Cancri e",
+    "ra": 133.8,
+    "dec": 28.3,
+    "sy_dist": 12.6,
+    "physical_properties": {
+      "inferred_composition": "Rocky"
+    }
+  },
+  {
+     "pl_name": "HD 209458 b",
+     "ra": 330.8,
+     "dec": 18.9,
+     "sy_dist": 48.0,
+     "physical_properties": {
+         "inferred_composition": "Gas Giant"
+     }
+  }
+]

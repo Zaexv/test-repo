@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exoplanet Explorer</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <div class="spinner"></div>
+      <h1>Exoplanet Explorer</h1>
+      <p>Loading the universe...</p>
+    </div>
+  </div>
+
+  <div id="app"></div>
+  <div id="ui-container">
+    <!-- Old Search Box (Hidden) -->
+    <!-- 
+    <div class="search-box">
+      <input type="text" id="search-input-old" placeholder="Search exoplanets..." autocomplete="off">
+      <div id="search-results" class="hidden"></div>
+    </div> 
+    -->
+
+    <div class="controls-ui">
+      <button id="btn-camera-mode">🚀 Spaceship Mode</button>
+      <button id="btn-reset">Reset View</button>
+    </div>
+
+    <!-- New Sidebar -->
+    <div id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <h2>Exoplanets</h2>
+        <input type="text" id="sidebar-search" placeholder="Filter planets..." autocomplete="off">
+      </div>
+      <ul id="planet-list">
+        <!-- Planets injected here -->
+      </ul>
+    </div>
+
+    <!-- Title Overlay -->
+    <div class="title-overlay">
+      <h1>Exoplanet Explorer</h1>
+      <p>Explore over 5,000 exoplanets in 3D space</p>
+    </div>
+
+    <!-- Instructions -->
+    <div class="instructions">
+      <div class="instruction-item">
+        <span class="icon">🖱️</span>
+        <span>Drag to rotate</span>
+      </div>
+      <div class="instruction-item">
+        <span class="icon">🔍</span>
+        <span>Scroll to zoom</span>
+      </div>
+      <div class="instruction-item">
+        <span class="icon">👆</span>
+        <span>Click planets for details</span>
+      </div>
+    </div>
+
+    <!-- Spaceship Mode HUD -->
+    <div id="spaceship-hud" class="spaceship-hud">
+      <h4>🚀 Spaceship Controls</h4>
+      <ul class="controls-list">
+        <li><span class="key">W/↑</span> <span>Forward</span></li>
+        <li><span class="key">S/↓</span> <span>Backward</span></li>
+        <li><span class="key">A/←</span> <span>Strafe Left</span></li>
+        <li><span class="key">D/→</span> <span>Strafe Right</span></li>
+        <li><span class="key">Space</span> <span>Up</span></li>
+        <li><span class="key">C</span> <span>Down</span></li>
+        <li><span class="key">Shift</span> <span>Boost (3x)</span></li>
+        <li><span class="key">Mouse</span> <span>Look Around</span></li>
+      </ul>
+    </div>
+  </div>
+  <div id="tooltip" class="tooltip hidden">
+    <h3 id="planet-name">Planet Name</h3>
+    <p>Distance: <span id="planet-dist">0</span> pc</p>
+    <p>Composition: <span id="planet-type">Unknown</span></p>
+  </div>
+  <div id="details-panel" class="details-panel hidden">
+    <button id="close-panel" class="close-panel-btn">×</button>
+    <h2 id="detail-name">Planet Name</h2>
+    <div class="detail-grid">
+      <div class="label">Distance</div>
+      <div class="value"><span id="detail-distance">0</span> pc</div>
+
+      <div class="label">Type</div>
+      <div class="value" id="detail-type">Unknown</div>
+
+      <div class="label">Radius</div>
+      <div class="value"><span id="detail-radius">?</span> x Earth</div>
+
+      <div class="label">Mass</div>
+      <div class="value"><span id="detail-mass">?</span> x Earth</div>
+
+      <div class="label">Orbital Period</div>
+      <div class="value"><span id="detail-period">?</span> days</div>
+
+      <div class="label">Discovery Year</div>
+      <div class="value" id="detail-year">20XX</div>
+    </div>
+    <div class="description-placeholder">
+      <p>Data provided by NASA Exoplanet Archive.</p>
+    </div>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
